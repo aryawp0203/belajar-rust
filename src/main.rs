@@ -1,10 +1,25 @@
 fn main() {
-    let a = 20;
-    let b = 5;
+    // if-else statement
+    // let umur = 20;
 
-    println!("Tambah: {}", a + b);
-    println!("Kurang: {}", a - b);
-    println!("Kali: {}", a * b);
-    println!("Bagi: {}", a / b);
-    println!("Modulus: {}", a % b);
+    // if umur >= 18 {
+    //     println!("Anda sudah dewasa.");
+    // } else {
+    //     println!("Anda masih di bawah umur.");
+    // }
+
+    // if-else if statement
+    let nilai = 85;
+
+    if nilai >= 90 {
+        println!("Nilai Anda A");
+    } else if nilai >= 80 {
+        println!("Nilai Anda B");
+    } else if nilai >= 70 {
+        println!("Nilai Anda C");
+    } else if nilai >= 60 {
+        println!("Nilai Anda D");
+    } else {
+        println!("Nilai Anda E");
+    }
 }
