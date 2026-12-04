@@ -1,7 +1,13 @@
 fn main() {
-    let mut umur = 25;
-    println!("Umur awal: {}", umur);
+    let nama: &str = "Budi";
+    let umur: u32 = 25;
+    let tinggi: f64 = 170.5;
+    let aktif: bool = true;
+    let nilai: char = 'A';
 
-    umur = 26;
-    println!("Umur setelah diubah: {}", umur);
+    println!("Nama: {}", nama);
+    println!("Umur: {}", umur);
+    println!("Tinggi: {}", tinggi);
+    println!("Aktif: {}", aktif);
+    println!("Nilai: {}", nilai);
 }

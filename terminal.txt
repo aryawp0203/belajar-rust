@@ -14,3 +14,14 @@ PS C:\Users\User\project-rust\belajar-rust> cargo run
      Running `target\debug\belajar-rust.exe`
 Umur awal: 25
 Umur setelah diubah: 26
+
+---
+PS C:\Users\User\project-rust\belajar-rust> cargo run
+   Compiling belajar-rust v0.1.0 (C:\Users\User\project-rust\belajar-rust)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.50s                                
+     Running `target\debug\belajar-rust.exe`
+Nama: Budi
+Umur: 25
+Tinggi: 170.5
+Aktif: true
+Nilai: A
