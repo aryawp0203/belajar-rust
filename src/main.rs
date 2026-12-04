@@ -1,4 +1,7 @@
 fn main() {
-    println!("Hello, world!");
-    println!("Selamat belajar Rust!");
+    let nama = "Budi";
+    let umur = 25;
+
+    println!("Nama: {}", nama);
+    println!("Umur: {}", umur);
 }
