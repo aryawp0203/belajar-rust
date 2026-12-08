@@ -1,0 +1,10 @@
+PS C:\Users\User\project-rust\belajar-rust> cargo run
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.02s
+     Running `target\debug\belajar-rust.exe`
+Masukkan nama mahasiswa: Budi
+Masukkan nilai (0-100): 85
+
+===== HASIL PENILAIAN =====
+Nama Mahasiswa: Budi
+Nilai: 85
+Status: LULUS
