@@ -1,12 +1,12 @@
-fn sapa() {
-    println!("Halo, selamat belajar Rust!");
+fn sapa(nama: &str) {
+    println!("Halo, {}", nama);
 }
 fn main() {
-    sapa();
-    sapa();
+    sapa("Budi");
+    sapa("Andi");
 }
 
 /*
-Halo, selamat belajar Rust!
-Halo, selamat belajar Rust!
+Halo, Budi
+Halo, Andi
 */
