@@ -1,11 +1,16 @@
-fn tampilkan_nama(nama: &String) {
-    println!("Nama: {}", nama);
+fn ubah_nama(nama: &mut String) {
+    nama.push_str(" Santoso");
 }
 
 fn main() {
-    let nama = String::from("Budi");
+    let mut nama = String::from("Budi");
 
-    tampilkan_nama(&nama);
+    ubah_nama(&mut nama);
 
-    println!("Data asli: {}", nama);
+    println!("{}", nama);
 }
+
+/*
+ * Output:
+ * Budi Santoso
+ */

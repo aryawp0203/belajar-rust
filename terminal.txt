@@ -11,3 +11,10 @@ PS C:\Users\User\project-rust\belajar-rust> cargo run
      Running `target\debug\belajar-rust.exe`
 Nama: Budi
 Data asli: Budi
+
+---
+PS C:\Users\User\project-rust\belajar-rust> cargo run
+   Compiling belajar-rust v0.1.0 (C:\Users\User\project-rust\belajar-rust)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.74s        
+     Running `target\debug\belajar-rust.exe`
+Budi Santoso
