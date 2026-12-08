@@ -1,6 +1,10 @@
 fn main() {
-    for angka in 1..6 {
+    let mut angka = 1;
+
+    while angka <= 5 {
         println!("Angka: {}", angka);
+
+        angka += 1;
     }
 }
 
