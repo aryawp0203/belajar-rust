@@ -1,16 +1,11 @@
-fn main() {
-    let nama1 = String::from("Belajar Rust");
-
-    let nama2 = nama1;
-
-    println!("{}", nama2); // benar
-    // println!("{}", nama1); // salah
-    /*
-     * Karena nama1 telah dipindahkan ke nama2, maka nama1 tidak lagi valid.
-     * Jika kita mencoba untuk menggunakan nama1, akan terjadi error.
-     */
+fn tampilkan_nama(nama: &String) {
+    println!("Nama: {}", nama);
 }
 
-/*
-Belajar Rust
-*/
+fn main() {
+    let nama = String::from("Budi");
+
+    tampilkan_nama(&nama);
+
+    println!("Data asli: {}", nama);
+}

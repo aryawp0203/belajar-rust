@@ -3,3 +3,11 @@ PS C:\Users\User\project-rust\belajar-rust> cargo run
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.62s        
      Running `target\debug\belajar-rust.exe`
 Belajar Rust
+
+---
+PS C:\Users\User\project-rust\belajar-rust> cargo run
+   Compiling belajar-rust v0.1.0 (C:\Users\User\project-rust\belajar-rust)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.51s        
+     Running `target\debug\belajar-rust.exe`
+Nama: Budi
+Data asli: Budi
