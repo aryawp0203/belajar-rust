@@ -1,10 +1,14 @@
 fn main() {
     let mut angka = 1;
 
-    while angka <= 5 {
+    loop {
         println!("Angka: {}", angka);
-
+        
         angka += 1;
+
+        if angka > 5 {
+            break;
+        }
     }
 }
 
