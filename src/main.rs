@@ -1,4 +1,12 @@
-fn main() {
-    println!("Hello, world!");
-    println!("Selamat belajar Rust!");
+fn sapa() {
+    println!("Halo, selamat belajar Rust!");
 }
+fn main() {
+    sapa();
+    sapa();
+}
+
+/*
+Halo, selamat belajar Rust!
+Halo, selamat belajar Rust!
+*/
