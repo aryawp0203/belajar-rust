@@ -1,13 +1,18 @@
 fn main() {
-    let angka = [10, 20, 30, 40, 50];
+    let mut angka = vec![10, 20, 30];
 
-    println!("{}", angka[0]);
-    println!("{}", angka[2]);
-    println!("{}", angka[4]);
+    angka.push(40);
+    angka.push(50);
+
+    for nilai in angka {
+        println!("{}", nilai);
+    }
 }
 
 /*
 10
+20
 30
+40
 50
 */
