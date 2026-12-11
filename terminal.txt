@@ -1,0 +1,9 @@
+PS C:\Users\User\project-rust\belajar-rust> cargo run
+   Compiling belajar-rust v0.1.0 (C:\Users\User\project-rust\belajar-rust)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.58s                                    
+     Running `target\debug\belajar-rust.exe`
+1
+2
+3
+...
+100
