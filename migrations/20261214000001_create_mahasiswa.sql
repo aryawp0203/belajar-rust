@@ -1,0 +1,7 @@
+CREATE TABLE mahasiswa (
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    nim VARCHAR(20) NOT NULL UNIQUE,
+    nama_mahasiswa VARCHAR(100) NOT NULL,
+    program_studi VARCHAR(100) NOT NULL,
+    jurusan VARCHAR(100) NOT NULL
+);

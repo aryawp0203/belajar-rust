@@ -1,0 +1,14 @@
+{% extends "layouts/base.html" %}
+{% block title %}Detail Mahasiswa{% endblock %}
+{% block content %}
+<div class="row justify-content-center"><div class="col-lg-8">
+  <div class="d-flex justify-content-between align-items-center mb-4"><h1 class="h2 mb-0">Detail Mahasiswa</h1><a class="btn btn-primary" href="/mahasiswa/{{ mahasiswa.id }}/edit">Edit</a></div>
+  <div class="card border-0 shadow-sm"><dl class="row card-body mb-0">
+    <dt class="col-sm-4 py-2">ID</dt><dd class="col-sm-8 py-2">{{ mahasiswa.id }}</dd>
+    <dt class="col-sm-4 py-2">NIM</dt><dd class="col-sm-8 py-2">{{ mahasiswa.nim }}</dd>
+    <dt class="col-sm-4 py-2">Nama Mahasiswa</dt><dd class="col-sm-8 py-2">{{ mahasiswa.nama_mahasiswa }}</dd>
+    <dt class="col-sm-4 py-2">Program Studi</dt><dd class="col-sm-8 py-2">{{ mahasiswa.program_studi }}</dd>
+    <dt class="col-sm-4 py-2">Jurusan</dt><dd class="col-sm-8 py-2">{{ mahasiswa.jurusan }}</dd>
+  </dl></div><a class="btn btn-outline-secondary mt-3" href="/mahasiswa">Kembali</a>
+</div></div>
+{% endblock %}

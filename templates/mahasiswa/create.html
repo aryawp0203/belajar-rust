@@ -1,0 +1,15 @@
+{% extends "layouts/base.html" %}
+{% block title %}Tambah Mahasiswa{% endblock %}
+{% block content %}
+<div class="row justify-content-center"><div class="col-lg-8">
+  <h1 class="h2 mb-4">Tambah Mahasiswa</h1>
+  {% if error != "" %}<div class="alert alert-danger">{{ error }}</div>{% endif %}
+  <form method="post" action="/mahasiswa" class="card border-0 shadow-sm"><div class="card-body p-4">
+    <div class="mb-3"><label class="form-label" for="nim">NIM</label><input class="form-control" id="nim" name="nim" maxlength="20" required value="{{ form.nim }}"></div>
+    <div class="mb-3"><label class="form-label" for="nama_mahasiswa">Nama Mahasiswa</label><input class="form-control" id="nama_mahasiswa" name="nama_mahasiswa" maxlength="100" required value="{{ form.nama_mahasiswa }}"></div>
+    <div class="mb-3"><label class="form-label" for="program_studi">Program Studi</label><input class="form-control" id="program_studi" name="program_studi" maxlength="100" required value="{{ form.program_studi }}"></div>
+    <div class="mb-4"><label class="form-label" for="jurusan">Jurusan</label><input class="form-control" id="jurusan" name="jurusan" maxlength="100" required value="{{ form.jurusan }}"></div>
+    <div class="d-flex gap-2"><button class="btn btn-primary" type="submit">Simpan</button><a class="btn btn-outline-secondary" href="/mahasiswa">Kembali</a></div>
+  </div></form>
+</div></div>
+{% endblock %}

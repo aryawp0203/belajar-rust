@@ -1,0 +1,75 @@
+PS C:\Users\User\project-rust\belajar-rust> docker exec -it postgres psql --username postgres                      
+psql (18.0 (Debian 18.0-1.pgdg13+3))
+Type "help" for help.
+
+postgres=# CREATE DATABASE db_mahasiswa;
+postgres=# GRANT ALL ON DATABASE db_mahasiswa TO developer;
+GRANT
+postgres=# ALTER DATABASE db_mahasiswa OWNER TO developer;
+ALTER DATABASE
+
+postgres=# \l
+postgres=# \q
+
+---
+C:\Users\User\project-rust\belajar-rust>cargo run  
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.39s
+     Running `target\debug\rust-mahasiswa.exe`
+2026-12-14T07:25:40.499231Z  INFO rust_mahasiswa: Aplikasi berjalan address=127.0.0.1:3000
+
+---
+PS C:\Users\User\project-rust\belajar-rust> docker exec -it postgres psql -h 127.0.0.1 -U developer -d db_mahasiswa
+psql (18.0 (Debian 18.0-1.pgdg13+3))
+Type "help" for help.
+
+db_mahasiswa=> \dt
+                List of tables
+ Schema |       Name       | Type  |   Owner   
+--------+------------------+-------+-----------
+ public | _sqlx_migrations | table | developer
+ public | mahasiswa        | table | developer
+(2 rows)
+
+db_mahasiswa=> \d mahasiswa
+                                   Table "public.mahasiswa"
+     Column     |          Type          | Collation | Nullable |           Default            
+----------------+------------------------+-----------+----------+------------------------------
+ id             | bigint                 |           | not null | generated always as identity
+ nim            | character varying(20)  |           | not null | 
+ nama_mahasiswa | character varying(100) |           | not null | 
+ program_studi  | character varying(100) |           | not null | 
+ jurusan        | character varying(100) |           | not null | 
+Indexes:
+    "mahasiswa_pkey" PRIMARY KEY, btree (id)
+    "mahasiswa_nim_key" UNIQUE CONSTRAINT, btree (nim)
+
+db_mahasiswa=> SELECT * FROM mahasiswa;
+ id | nim | nama_mahasiswa | program_studi | jurusan 
+----+-----+----------------+---------------+---------
+(0 rows)
+
+... 
+setelah diinput 1 data mahasiswa di http://127.0.0.1:3000/mahasiswa/create
+...
+db_mahasiswa=> SELECT * FROM mahasiswa;
+ id |    nim     | nama_mahasiswa |     program_studi     |       jurusan       
+----+------------+----------------+-----------------------+---------------------
+  1 | 2602031013 | Arya WP        | D3 Teknik Informatika | Komputer dan Bisnis
+(1 row)
+
+... 
+setelah edit 1 data mahasiswa di http://127.0.0.1:3000/mahasiswa/1/edit
+...
+db_mahasiswa=> SELECT * FROM mahasiswa;
+ id |    nim    | nama_mahasiswa |  program_studi  | jurusan 
+----+-----------+----------------+-----------------+---------
+  1 | 260203123 | Ardi Pratama   | D3 Teknik Mesin | JRMIP
+(1 row)
+
+... 
+setelah hapus 1 data mahasiswa http://127.0.0.1:3000/mahasiswa?status=deleted
+...
+db_mahasiswa=> SELECT * FROM mahasiswa;
+ id | nim | nama_mahasiswa | program_studi | jurusan 
+----+-----+----------------+---------------+---------
+(0 rows)
