@@ -34,3 +34,4 @@ Jalankan project dengan `cargo run`, lalu buka `http://127.0.0.1:3000` di browse
 ## Langkah berikutnya
 
 Tambahkan routing, validasi input, dan penanganan error sesuai kebutuhan aplikasi.
+

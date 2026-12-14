@@ -1,4 +1,4 @@
-# Personal Portfolio — Wiyono
+# Personal Portfolio — Arya WP
 
 Landing page portfolio pribadi berbasis Rust, Axum, dan file statis HTML/CSS/JavaScript.
 

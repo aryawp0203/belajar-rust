@@ -15,3 +15,4 @@ if (toggle && icon) {
     update();
   });
 }
+

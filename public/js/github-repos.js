@@ -39,3 +39,4 @@ if (section) {
     })
     .catch(() => { status.textContent = 'Repositori belum dapat dimuat. Coba muat ulang halaman.'; });
 }
+

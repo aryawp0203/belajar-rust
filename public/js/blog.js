@@ -11,3 +11,4 @@ if (!allowedPosts.has(slug)) {
     .then(markdown => { content.innerHTML = marked.parse(markdown); })
     .catch(() => { content.textContent = 'Artikel gagal dimuat.'; });
 }
+

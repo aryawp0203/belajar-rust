@@ -26,3 +26,4 @@ Pisahkan ide ke dalam bagian pendek. Beri judul yang menjelaskan isi bagian dan 
 ## Simpan bersama project
 
 File Markdown dapat disimpan di version control. Perubahan tulisan pun tercatat bersama perubahan kode, sehingga mudah ditinjau dan dipelihara.
+
