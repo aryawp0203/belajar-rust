@@ -764,4 +764,4 @@ body,
 
 .github-grid .project-card h2 {
     overflow-wrap: anywhere
-}
+}.markdown-body{max-width:790px;margin:24px auto;padding:34px;border:1px solid #ffffff16;border-radius:16px;background:#111b2caa}.markdown-body h1,.markdown-body h2,.markdown-body h3{font-family:Manrope,sans-serif;line-height:1.25;margin:26px 0 12px}.markdown-body h1{font-size:clamp(30px,5vw,44px);margin-top:16px}.markdown-body h2{font-size:24px}.markdown-body p,.markdown-body li{color:var(--muted);margin:12px 0}.markdown-body ul,.markdown-body ol{padding-left:24px}.markdown-body a{color:var(--cyan);text-decoration:underline}.markdown-body pre{overflow:auto;padding:18px;background:#080e19;border:1px solid #ffffff12;border-radius:10px;margin:18px 0}.markdown-body code{font:13px/1.7 Consolas,monospace;color:#a6e9d2}.markdown-body :not(pre)>code{background:#ffffff12;padding:2px 6px;border-radius:5px}.markdown-body blockquote{border-left:3px solid var(--cyan);padding-left:16px;color:var(--muted)}.light-theme .markdown-body{background:#ffffffc9;border-color:#dce3ef}.light-theme .markdown-body pre{background:#e9eef7}.light-theme .markdown-body code{color:#145a4b}
