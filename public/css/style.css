@@ -556,3 +556,96 @@ footer {
         width: 220px
     }
 }
+
+/* Theme switcher and light palette */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+
+.theme-toggle {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid #ffffff24;
+    background: #111b2c;
+    color: #f4d66a;
+    font-size: 20px;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    transition: transform .2s, background .25s, color .25s
+}
+
+.theme-toggle:hover {
+    border-color: var(--cyan);
+    transform: rotate(15deg)
+}
+
+body,
+.site-header,
+.project-card,
+.code-card,
+.availability,
+.stat-card,
+.button-quiet {
+    transition: background-color .25s, color .25s, border-color .25s
+}
+
+.light-theme {
+    color-scheme: light;
+    --bg: #f3f6fc;
+    --panel: #fff;
+    --text: #172033;
+    --muted: #596579;
+    background: radial-gradient(ellipse 34% 33% at 53% 13%, rgba(224, 92, 161, .15), transparent 75%), radial-gradient(ellipse 30% 40% at 68% 83%, rgba(0, 173, 210, .12), transparent 75%), var(--bg);
+    color: var(--text)
+}
+
+.light-theme .nav-links a,
+.light-theme .eyebrow,
+.light-theme .intro,
+.light-theme .section>p:not(.section-kicker),
+.light-theme .project-card p {
+    color: var(--muted)
+}
+
+.light-theme .brand small,
+.light-theme footer {
+    color: #657087
+}
+
+.light-theme .availability,
+.light-theme .stat-card,
+.light-theme .code-card,
+.light-theme .button-quiet,
+.light-theme .project-card,
+.light-theme .theme-toggle {
+    background: #ffffffd9;
+    border-color: #dce3ef;
+    color: var(--text)
+}
+
+.light-theme .code-card code {
+    color: #39465c
+}
+
+.light-theme .code-card code b {
+    color: #087e65
+}
+
+@media(max-width:760px) {
+    .nav-actions {
+        margin-left: auto
+    }
+
+    .theme-toggle {
+        width: 32px;
+        height: 32px
+    }
+
+    .navbar {
+        gap: 10px
+    }
+}
