@@ -1,0 +1,177 @@
+PS C:\Users\User\project-rust\belajar-rust> rustc --version
+rustc 1.100.1 (20ddd0171 2026-11-25)
+
+PS C:\Users\User\project-rust\belajar-rust> cargo --version
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+
+PS C:\Users\User\project-rust\belajar-rust> cargo add axum 
+    Updating crates.io index
+      Adding axum v0.8.9 to dependencies                                                                   
+             Features:
+             + form
+             + http1
+             + json
+             + matched-path
+             + original-uri
+             + query
+             + tokio
+             + tower-log
+             + tracing
+             - __private
+             - __private_docs
+             - http2
+             - macros
+             - multipart
+             - ws
+    Updating crates.io index
+     Locking 50 packages to highest Rust 1.100.1 compatible versions                                       
+      Adding atomic-waker v1.1.2
+      Adding axum v0.8.9
+      Adding axum-core v0.5.6
+      Adding bytes v1.12.2
+      Adding form_urlencoded v1.2.3
+      Adding futures-core v0.3.34
+      Adding futures-task v0.3.34
+      Adding futures-util v0.3.34
+      Adding http v1.6.0
+      Adding http-body v1.1.0
+      Adding http-body-util v0.1.5
+      Adding httparse v1.10.1
+      Adding httpdate v1.0.3
+      Adding hyper v1.13.1
+      Adding hyper-util v0.1.22
+      Adding itoa v1.0.19
+      Adding libc v0.2.191
+      Adding log v0.4.35
+      Adding matchit v0.8.4 (available: v0.8.6)
+      Adding memchr v2.8.4
+      Adding mime v0.3.18
+      Adding mio v1.2.6
+      Adding percent-encoding v2.3.2
+      Adding pin-project-lite v0.2.19
+      Adding proc-macro2 v1.0.107
+      Adding quote v1.0.47
+      Adding ryu v1.0.23
+      Adding serde v1.0.230
+      Adding serde_core v1.0.230
+      Adding serde_derive v1.0.230
+      Adding serde_json v1.0.157
+      Adding serde_path_to_error v0.1.20
+      Adding serde_urlencoded v0.7.1
+      Adding slab v0.4.12
+      Adding smallvec v1.16.6
+      Adding socket2 v0.6.7
+      Adding syn v3.0.10
+      Adding sync_wrapper v1.0.3
+      Adding tokio v1.54.2
+      Adding tokio-macros v2.7.2
+      Adding tower v0.5.3
+      Adding tower-layer v0.3.3
+      Adding tower-service v0.3.3
+      Adding tracing v0.1.44
+      Adding tracing-core v0.1.37
+      Adding unicode-ident v1.0.27
+      Adding wasi v0.11.1+wasi-snapshot-preview1
+      Adding windows-link v0.2.1
+      Adding windows-sys v0.61.2
+      Adding zmij v1.0.23
+
+PS C:\Users\User\project-rust\belajar-rust> cargo add tokio --features full
+    Updating crates.io index
+      Adding tokio v1.54.2 to dependencies
+             Features:
+             + bytes
+             + fs
+             + full
+             + io-std
+             + io-util
+             + libc
+             + macros
+             + net
+             + parking_lot
+             + process
+             + rt
+             + rt-multi-thread
+             + signal
+             + signal-hook-registry
+             + socket2
+             + sync
+             + time
+             + tokio-macros
+             - io-uring
+             - mio
+             - schedule-latency
+             - taskdump
+             - test-util
+             - tracing
+             - windows-sys
+    Updating crates.io index
+     Locking 9 packages to highest Rust 1.100.1 compatible versions
+      Adding bitflags v2.13.2
+      Adding cfg-if v1.0.5
+      Adding errno v0.3.15
+      Adding lock_api v0.4.14
+      Adding parking_lot v0.12.5
+      Adding parking_lot_core v0.9.12
+      Adding redox_syscall v0.5.18
+      Adding scopeguard v1.2.0
+      Adding signal-hook-registry v1.4.9
+
+PS C:\Users\User\project-rust\belajar-rust> cargo add tower-http --features fs
+    Updating crates.io index
+      Adding tower-http v0.7.1 to dependencies
+             Features:
+             + fs
+             + futures-core
+             + futures-util
+             + httpdate
+             + mime
+             + mime_guess
+             + set-status
+             37 deactivated features
+    Updating crates.io index
+    Blocking waiting for file lock on package cache                                                        
+     Locking 6 packages to highest Rust 1.100.1 compatible versions
+      Adding futures-sink v0.3.34
+      Adding http-range-header v0.4.2
+      Adding mime_guess v2.0.5
+      Adding tokio-util v0.7.20
+      Adding tower-http v0.7.1
+      Adding unicase v2.10.0
+
+PS C:\Users\User\project-rust\belajar-rust> mkdir public      
+
+    Directory: C:\Users\User\project-rust\belajar-rust
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          14/12/2026    10:41                public
+
+PS C:\Users\User\project-rust\belajar-rust> mkdir public/css
+
+    Directory: C:\Users\User\project-rust\belajar-rust\public
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          14/12/2026    10:41                css
+
+PS C:\Users\User\project-rust\belajar-rust> mkdir public/js
+
+    Directory: C:\Users\User\project-rust\belajar-rust\public
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          14/12/2026    10:41                js
+
+PS C:\Users\User\project-rust\belajar-rust> mkdir public/images
+
+    Directory: C:\Users\User\project-rust\belajar-rust\public
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          14/12/2026    10:41                images
+
+PS C:\Users\User\project-rust\belajar-rust> cargo run
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running `target\debug\belajar-rust.exe`
+Server berjalan di http://127.0.0.1:3000
