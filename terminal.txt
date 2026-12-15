@@ -1,0 +1,110 @@
+PS C:\Users\User\project-rust\belajar-rust> npm create tauri-app@latest                            
+Need to install the following packages:
+create-tauri-app@4.7.5
+Ok to proceed? (y) 
+
+
+> npx
+> create-tauri-app
+
+✔ Project name · kasir
+✔ Identifier · com.aryawp.kasir
+✔ Choose which language to use for your frontend · TypeScript / JavaScript - (pnpm, yarn, npm, deno, bun)
+✔ Choose your package manager · npm
+✔ Choose your UI template · React - (https://react.dev/)
+✔ Choose your UI flavor · TypeScript
+
+Template created! To get started run:
+  cd kasir
+  npm install
+  npm run tauri android init
+
+For Desktop development, run:
+  npm run tauri dev
+
+For Android development, run:
+  npm run tauri android dev
+
+---
+PS C:\Users\User\project-rust\belajar-rust> cd kasir          
+PS C:\Users\User\project-rust\belajar-rust\kasir> npm install
+
+added 28 packages, and audited 29 packages in 25s
+
+10 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+PS C:\Users\User\project-rust\belajar-rust\kasir> npx tauri info         
+
+[✔] Environment
+    - OS: Windows 10.0.26300 x86_64 (X64)
+    ✔ WebView2: 158.0.4370.61
+    ✔ MSVC: Visual Studio Community 2022
+    ✔ rustc: 1.100.1 (20ddd0171 2026-11-25)
+    ✔ cargo: 1.100.1 (3acc79c0c 2026-11-05)
+    ✔ rustup: 1.29.3 (edbc831ce 2026-11-02)
+    ✔ Rust toolchain: stable-x86_64-pc-windows-msvc (default)
+    - node: 22.21.1
+    - npm: 10.9.4
+
+[-] Packages
+    - tauri 🦀: 2
+    - tauri-build 🦀: No version detected
+    - wry 🦀: No version detected
+    - tao 🦀: No version detected
+    - @tauri-apps/api  ⱼₛ: 2.13.0
+    - @tauri-apps/cli  ⱼₛ: 2.13.1
+
+[-] Plugins
+    - tauri-plugin-opener 🦀: 2
+    - @tauri-apps/plugin-opener  ⱼₛ: 2.7.3
+
+[-] App
+    - build-type: bundle
+    - CSP: unset
+    - frontendDist: ../dist
+    - devUrl: http://localhost:1420/
+    - framework: React
+    - bundler: Vite
+
+---
+PS C:\Users\User\project-rust\belajar-rust\kasir> npm run tauri dev 
+
+> kasir@0.1.0 tauri
+> tauri dev
+
+     Running BeforeDevCommand (`npm run dev`)
+
+> kasir@0.1.0 dev
+> vite
+
+
+  VITE v8.4.3  ready in 275 ms
+
+  ➜  Local:   http://localhost:1420/
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info Watching C:\Users\User\project-rust\belajar-rust\kasir\src-tauri for changes...
+    Updating crates.io index
+     Locking 417 packages to highest Rust 1.100.1 compatible versions
+      Adding target-lexicon v0.13.5 (available: v0.13.6)
+  Downloaded adler2 v2.0.1                                  
+  Downloaded vswhom v0.1.0                                  
+  Downloaded vswhom-sys v0.1.3                              
+  Downloaded time-core v0.1.9                               
+  Downloaded typeid v1.0.3
+  ...
+  ...
+  Compiling tauri-plugin v2.8.1                            
+   Compiling tauri-codegen v2.8.1
+   Compiling tauri-build v2.8.1
+   Compiling tauri v2.13.1                                  
+   Compiling tauri-plugin-opener v2.7.3
+   Compiling tauri-macros v2.8.1
+   Compiling kasir v0.1.0 (C:\Users\User\project-rust\belajar-rust\kasir\src-tauri)
+   Compiling tao v0.38.0                                    
+   Compiling webview2-com v0.39.1                           
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 25s
+     Running `target\debug\kasir.exe`
+
+---
