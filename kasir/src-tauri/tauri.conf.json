@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "kasir",
+  "productName": "Kiosku POS",
   "version": "0.1.0",
   "identifier": "com.aryawp.kasir",
   "build": {

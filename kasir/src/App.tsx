@@ -115,7 +115,7 @@ function App() {
     const wasEditing = editingProductId !== undefined;
     try {
       await saveProduct({ name, price, stock }, editingProductId);
-      await refresh();
+      setProducts(await listProducts());
     } catch (cause) {
       setProductFormError(errorMessage(cause));
       return;
