@@ -27,10 +27,36 @@ export async function saveProduct(product: Pick<Product, "name" | "price" | "sto
       [product.name.trim(), product.price, product.stock],
     );
   } else {
+    const products = await db.select<Product[]>(
+      "SELECT id, name, price, stock, active FROM products WHERE id = $1",
+      [id],
+    );
+    const existing = products[0];
+    if (!existing) {
+      throw new Error("Produk sudah tidak ada. Muat ulang daftar produk lalu coba lagi.");
+    }
+    if (existing.active !== 1) {
+      throw new Error("Produk sudah diarsipkan dan tidak dapat diubah.");
+    }
+
     await db.execute(
-      "UPDATE products SET name = $1, price = $2, stock = $3 WHERE id = $4 AND active = 1",
+      "UPDATE products SET name = $1, price = $2, stock = $3 WHERE id = $4",
       [product.name.trim(), product.price, product.stock, id],
     );
+    const updatedProducts = await db.select<Product[]>(
+      "SELECT id, name, price, stock, active FROM products WHERE id = $1",
+      [id],
+    );
+    const updated = updatedProducts[0];
+    if (
+      !updated ||
+      updated.active !== 1 ||
+      updated.name !== product.name.trim() ||
+      updated.price !== product.price ||
+      updated.stock !== product.stock
+    ) {
+      throw new Error("Perubahan produk belum tersimpan. Muat ulang daftar produk lalu coba lagi.");
+    }
   }
 }
 

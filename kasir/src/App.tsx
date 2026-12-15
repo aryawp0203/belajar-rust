@@ -111,18 +111,19 @@ function App() {
       setProductFormError("Isi nama produk, harga Rupiah positif, dan stok bilangan bulat minimal 0.");
       return;
     }
+    const editingProductId = productDialog === null || productDialog === false ? undefined : productDialog.id;
+    const wasEditing = editingProductId !== undefined;
     try {
-      const current = productDialog;
-      await saveProduct({ name, price, stock }, current || undefined);
-      setProductDialog(false);
-      setProductFormError("");
-      setError("");
-      setNotice(current ? "Produk berhasil diperbarui." : "Produk berhasil ditambahkan.");
+      await saveProduct({ name, price, stock }, editingProductId);
+      await refresh();
     } catch (cause) {
       setProductFormError(errorMessage(cause));
       return;
     }
-    await refresh().catch((cause: unknown) => setError(errorMessage(cause)));
+    setProductDialog(false);
+    setProductFormError("");
+    setError("");
+    setNotice(wasEditing ? "Produk berhasil diperbarui." : "Produk berhasil ditambahkan.");
   }
 
   async function handleArchive(product: Product) {
