@@ -108,3 +108,31 @@ PS C:\Users\User\project-rust\belajar-rust\kasir> npm run tauri dev
      Running `target\debug\kasir.exe`
 
 ---
+PS C:\Users\User\project-rust\belajar-rust\kasir> npm install
+
+added 1 package, and audited 30 packages in 11s
+
+10 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+PS C:\Users\User\project-rust\belajar-rust\kasir> npm run tauri dev
+
+> kasir@0.1.0 tauri
+> tauri dev
+
+     Running BeforeDevCommand (`npm run dev`)
+
+> kasir@0.1.0 dev
+> vite
+
+09.20.54 [vite] (client) Re-optimizing dependencies because lockfile has changed
+
+  VITE v8.4.3  ready in 723 ms
+
+  ➜  Local:   http://localhost:1420/
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info Watching C:\Users\User\project-rust\belajar-rust\kasir\src-tauri for changes...
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.64s
+     Running `target\debug\kasir.exe`
+ 

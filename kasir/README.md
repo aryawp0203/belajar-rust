@@ -1,12 +1,41 @@
-# Tauri + React + Typescript
+# Kiosku POS
 
-This template should help get you started developing with Tauri, React and Typescript in Vite.
+Aplikasi kasir desktop untuk toko kecil, dibuat dengan Tauri v2, React, dan TypeScript. Kiosku menyediakan manajemen produk dan stok, transaksi tunai, serta riwayat transaksi yang disimpan lokal.
 
 ## Preview
 
-Berikut tampilan halaman pertama setelah aplikasi berhasil dijalankan:
+### Transaksi
 
-![Halaman pertama aplikasi](preview/preview1.png)
+![Halaman transaksi dengan katalog produk, keranjang, total, pembayaran, dan kembalian](preview/pv-transaksi.png)
+
+### Produk
+
+![Daftar produk dan status stok](preview/pv-produk.png)
+
+![Form tambah produk](preview/pv-produk-add.png)
+
+![Form ubah produk](preview/pv-produk-edit.png)
+
+### Riwayat transaksi
+
+![Daftar riwayat transaksi](preview/pv-riwayat.png)
+
+![Detail transaksi](preview/pv-riwayat-detail.png)
+
+## Menjalankan aplikasi
+
+Jalankan dari direktori proyek `kasir`:
+
+```sh
+npm install
+npm run tauri dev
+```
+
+Untuk membuat build desktop:
+
+```sh
+npm run tauri build
+```
 
 ## Recommended IDE Setup
 
